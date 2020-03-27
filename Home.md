@@ -1,1 +1,1 @@
-Welcome to the summer-web-20 wiki!
+Welcome to the Summer Web wiki!

@@ -46,7 +46,7 @@ After this command is done, you'll find a file called ```package.json```, which 
 
 To install express, simply run ```npm install express``` this will add express into your ```package.json``` as well as the ```node_modules``` folder of your project.
 
-After this is done, go through the [express documentation]() to get started with building your API. You can use the startup code that is provided in the master branch to get started, or start from scratch. Your API should serve the following requests:
+After this is done, go through the [express documentation](https://expressjs.com/en/starter/hello-world.html) to get started with building your API. You can use the startup code that is provided in the master branch to get started, or start from scratch. Your API should serve the following requests:
 
 - GET Request for all items.
 - GET Request for a specific item (specified using a unique identifier).

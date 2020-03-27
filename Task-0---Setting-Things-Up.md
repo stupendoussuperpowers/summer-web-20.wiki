@@ -19,22 +19,6 @@ You are free to use any IDE that you'd like to use, and it has no say whatsoever
 
 [Sublime Text 3](https://www.sublimetext.com/3)
 
-- ### Cloning this Repo
-To clone this repository, follow these steps:
-
-```git clone https://github.com/stupendoussuperpowers/summer-web-20```
-
-```cd summer-web-20```
-
-```git checkout -b <FirstName-LastName>```
-
-After every task, you are expected to push your code to your branch. To do that, simply make changes to your code in the folder "summer-web-20" and do the following:
-
-```git add .```
-
-```git commit -m "Task-#"```
-
-```git push origin <branch-name>``` (never push to master, make sure you're in your branch before making changes)
 
 ***
 # Vanilla JS 

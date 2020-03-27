@@ -35,3 +35,25 @@ After every task, you are expected to push your code to your branch. To do that,
 ```git commit -m "Task-#"```
 
 ```git push origin <branch-name>``` (never push to master, make sure you're in your branch before making changes)
+
+***
+# Vanilla JS 
+
+The language that all the frameworks we'll be using during the course of this project are based on JavaScript. Vanilla JS is the term used for applications that use just JavaScript, and no other libraries on top of it. Following are some links to getting a familiarity with the language. Go through them while you install all the above mentioned software.
+
+- Basic introduction to JavaScript
+
+- - [Fun general guide for JS](https://jsforcats.com)
+
+- - [DOM Manipulation](https://www.theodinproject.com/courses/web-development-101/lessons/dom-manipulation)
+
+- - [ES6](https://www.w3schools.com/js/js_es6.asp)
+
+
+- [Callback Functions](https://javascript.info/callbacks)
+
+- [Promises](https://javascript.info/promise-basics)
+
+- [Async/Await](https://javascript.info/async-await)
+
+

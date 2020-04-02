@@ -27,7 +27,7 @@ The language that all the frameworks we'll be using during the course of this pr
 
 - Basic introduction to JavaScript
 
-- - [Fun general guide for JS](https://jsforcats.com)
+- - [Fun general guide for JS](http://jsforcats.com)
 
 - - [DOM Manipulation](https://www.theodinproject.com/courses/web-development-101/lessons/dom-manipulation)
 

@@ -5,6 +5,17 @@ Node.js is a runtime library which let's you run JavaScript outside of your brow
 
 [Download Link](https://nodejs.org/en/download/)
 
+Once done with the download, you can check if it's properly installed by running node on your console.
+```
+>$ node --version
+v12.14.0
+>$ node
+> console.log("Hello World")
+Hello World
+undefined
+> 1+'1'
+'11'
+```
 - ### Postman
 Postman is a software that allows you manage and test your calls to an API without having to write a fully implemented frontend code for the same. This is a tool which is an absolute time saver when it comes to debugging your routes.
 

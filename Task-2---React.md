@@ -107,4 +107,4 @@ Identify parts of the page that should be their own components. Reuse these comp
 * Make your app pretty!
 
 ### Additional features
-* Get songs from an API using Fetch instead of hard coding data locally.
+* Get songs from an API using Fetch instead of hard coding data locally. Do this only after finishing the features mentioned above.

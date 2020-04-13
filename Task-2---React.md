@@ -75,8 +75,8 @@ class SayHello extends React.Component {
   }
 }
 ```
-* [State] in React.
-* [setState]. This is used to change the state in a class component.
+* [State](https://www.youtube.com/watch?v=4ORZ1GmjaMc&list=PLC3y8-rFHvwgg3vaYJgHGnModB54rxOk3&index=10) in React.
+* [setState()](https://www.youtube.com/watch?v=uirRaVjRsf4&list=PLC3y8-rFHvwgg3vaYJgHGnModB54rxOk3&index=11) is used to update the state in a class component.
 
 ### Event Handling
 
@@ -88,7 +88,16 @@ Your page could have several places where a user interacts with it. For example,
 The Fetch API can be used to send network requests to a server and load new information. This data could then be used on our page.
 [Read More](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)
 
-###Task
+## Task
 
-For this task, you'll have to recreate a playlist/album section for your music streaming application.
+For this task, you'll have to create the UI for a playlist/album section of a music streaming application. 
+Here's some inspiration from the Spotify and Apple Music desktop apps. Implement just the major features for now.
+![Spotify]
+![Apple Music]
 
+Identify parts of the page that should be their own components. Reuse these components where required. Identify whether these components should have some data passed as props or not, or whether it requires state. Focus on getting the basic structure done before thinking of styling.
+
+* Add a header that shows the title of the Album/Playlist along with an image.
+* A list of all the songs in the Album/Playlist with some information (Name, Length, Artist, etc). Each song could be it's own component.
+* Highlight the song that is currently being played by styling it different. If a user clicks on another song, update the song that's currently being played.
+* Make your app pretty!

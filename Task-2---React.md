@@ -105,3 +105,6 @@ Identify parts of the page that should be their own components. Reuse these comp
 * A list of all the songs in the Album/Playlist with some information (Name, Length, Artist, etc). Each song could be it's own component.
 * Highlight the song that is currently being played by styling it different. If a user clicks on another song, update the song that's currently being played.
 * Make your app pretty!
+
+### Additional features
+* Get songs from an API using Fetch instead of hard coding data locally.

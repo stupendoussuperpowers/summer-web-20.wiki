@@ -93,8 +93,11 @@ The Fetch API can be used to send network requests to a server and load new info
 For this task, you'll have to create the UI for a playlist/album section of a music streaming application. 
 Here's some inspiration from the Spotify and Apple Music desktop apps. Implement just the major features for now.
 
-![Apple_Music](https://github.com/stupendoussuperpowers/summer-web-20/blob/master/task-2/apple_music.png)
-![Spotify](https://github.com/stupendoussuperpowers/summer-web-20/blob/master/task-2/spotify.png)
+<p align="center">
+<img src="https://github.com/stupendoussuperpowers/summer-web-20/blob/master/task-2/apple_music.png" width="600">
+<img src="https://github.com/stupendoussuperpowers/summer-web-20/blob/master/task-2/spotify.png" width="600">
+</p>
+
 
 Identify parts of the page that should be their own components. Reuse these components where required. Identify whether these components should have some data passed as props or not, or whether it requires state. Focus on getting the basic structure done before thinking of styling.
 

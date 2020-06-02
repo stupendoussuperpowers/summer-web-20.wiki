@@ -1,5 +1,3 @@
-# Node + MongoDB
-
 The "full stack" of any web app will consist of a database. Databases are used to save permanent information relating to your web app. So far, the data that we served, accepted, or edited, were saved in Arrays inside of our NodeJS code. This is an impractical solution for storing data that needs to be available for longer, more securely, and more reliably. That's where databases come in. 
 
 Databases come in many shapes and sizes. Some of them are table based, other are based more on JSON-like objects. MongoDB is one such JSON-like database, which is a popular database for web applications. 

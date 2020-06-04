@@ -3,7 +3,7 @@
 #### Problems faced without context API
 
 Let's say we have a component called NavItem which is needs a prop for the color
-of it's text. This component is rendered by a Navigation component which in turn
+of its text. This component is rendered by a Navigation component which in turn
 is rendered by the App component. The App component has the state of the
 selected NavItem and thus we pass down the color for the NavItem from here to
 the Navigation component, which again passes it down to the NavItem component.
@@ -13,7 +13,7 @@ App -> Navigation -> NavItem
 ```
 
 Notice how we needed to send down the prop to Navigation even though we didn't
-use it there for anything but passing it down as a prop to it's child component.
+use it there for anything but passing it down as a prop to its child component.
 This may not be a problem for a small project but when the project has a large
 number of components it becomes a cumbersome task and adds a lot of unnecessary
 code.
@@ -59,9 +59,9 @@ which will now have various features listed below:
 - Add another page to show a list of playlists available.
 - Allow adding, removing songs from a playlist
 - Allow creation and deletion of playlists.
-- Navbar ofcourse to switch between pages.
+- Navbar of course to switch between pages.
 - Make it look pretty!!!
 
 Here's a useful [video](https://www.youtube.com/watch?v=XuFDcZABiDQ) that might
-help you out in order to uunderstand how to go aout with the initial setup for
+help you out in order to understand how to go about with the initial setup for
 your application
